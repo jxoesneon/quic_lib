@@ -1,1 +1,1 @@
-export 'dart:io' show InternetAddress;
+export 'dart:io' show InternetAddress, InternetAddressType;
